@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:19:36Z",
+  "generated_at": "2026-12-15T23:09:35Z",
   "source": "abfallplus.de (app_id=de.k4systems.abfalllkbz, Kommune=Arnsdorf)",
   "bins": {
     "restmuell": [
@@ -72,7 +72,6 @@
       "2027-12-08"
     ],
     "gelbe_tonne": [
-      "2026-12-15",
       "2026-12-30",
       "2027-01-14",
       "2027-01-28",
